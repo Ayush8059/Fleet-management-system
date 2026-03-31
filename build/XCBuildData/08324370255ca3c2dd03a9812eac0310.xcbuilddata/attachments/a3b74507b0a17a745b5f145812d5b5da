@@ -1,0 +1,66 @@
+{
+  "" : {
+    "const-values" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/FirebaseMLModelDownloader-primary.swiftconstvalues",
+    "dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/FirebaseMLModelDownloader-primary.d",
+    "diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/FirebaseMLModelDownloader-primary.dia",
+    "emit-module-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/FirebaseMLModelDownloader-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/FirebaseMLModelDownloader-primary-emit-module.dia",
+    "pch" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/FirebaseMLModelDownloader-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/FirebaseMLModelDownloader-primary.swiftdeps"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/CustomModel.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/CustomModel.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/CustomModel.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/CustomModel.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/DeviceLogger.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/DeviceLogger.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/DeviceLogger.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/DeviceLogger.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/DownloaderUserDefaults.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/DownloaderUserDefaults.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/DownloaderUserDefaults.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/DownloaderUserDefaults.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/FileDownloader.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/FileDownloader.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/FileDownloader.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/FileDownloader.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/LocalModelInfo.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/LocalModelInfo.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/LocalModelInfo.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/LocalModelInfo.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/ModelDownloadConditions.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelDownloadConditions.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelDownloadConditions.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelDownloadConditions.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/ModelDownloadTask.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelDownloadTask.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelDownloadTask.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelDownloadTask.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/ModelDownloader.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelDownloader.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelDownloader.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelDownloader.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/ModelFileManager.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelFileManager.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelFileManager.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelFileManager.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/ModelInfoRetriever.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelInfoRetriever.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelInfoRetriever.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/ModelInfoRetriever.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseMLModelDownloader/Sources/RemoteModelInfo.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/RemoteModelInfo.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/RemoteModelInfo.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseMLModelDownloader.build/Objects-normal/arm64/RemoteModelInfo.o"
+  }
+}

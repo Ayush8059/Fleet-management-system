@@ -1,0 +1,21 @@
+{
+  "" : {
+    "const-values" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/FirebaseFunctionsCombineSwift-primary.swiftconstvalues",
+    "dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/FirebaseFunctionsCombineSwift-primary.d",
+    "diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/FirebaseFunctionsCombineSwift-primary.dia",
+    "emit-module-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/FirebaseFunctionsCombineSwift-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/FirebaseFunctionsCombineSwift-primary-emit-module.dia",
+    "pch" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/FirebaseFunctionsCombineSwift-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/FirebaseFunctionsCombineSwift-primary.swiftdeps"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCombineSwift/Sources/Functions/Functions+Combine.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/Functions+Combine.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/Functions+Combine.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/Functions+Combine.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCombineSwift/Sources/Functions/HTTPSCallable+Combine.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/HTTPSCallable+Combine.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/HTTPSCallable+Combine.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseFunctionsCombineSwift.build/Objects-normal/arm64/HTTPSCallable+Combine.o"
+  }
+}

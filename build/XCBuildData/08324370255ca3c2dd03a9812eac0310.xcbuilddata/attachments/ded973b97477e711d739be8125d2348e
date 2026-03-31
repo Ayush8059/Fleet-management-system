@@ -1,0 +1,46 @@
+{
+  "" : {
+    "const-values" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/FirebaseAuthCombineSwift-primary.swiftconstvalues",
+    "dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/FirebaseAuthCombineSwift-primary.d",
+    "diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/FirebaseAuthCombineSwift-primary.dia",
+    "emit-module-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/FirebaseAuthCombineSwift-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/FirebaseAuthCombineSwift-primary-emit-module.dia",
+    "pch" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/FirebaseAuthCombineSwift-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/FirebaseAuthCombineSwift-primary.swiftdeps"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCombineSwift/Sources/Auth/Auth+Combine.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/Auth+Combine.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/Auth+Combine.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/Auth+Combine.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCombineSwift/Sources/Auth/GameCenterAuthProvider+Combine.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/GameCenterAuthProvider+Combine.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/GameCenterAuthProvider+Combine.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/GameCenterAuthProvider+Combine.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCombineSwift/Sources/Auth/MultiFactor+Combine.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/MultiFactor+Combine.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/MultiFactor+Combine.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/MultiFactor+Combine.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCombineSwift/Sources/Auth/MultiFactorResolver+Combine.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/MultiFactorResolver+Combine.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/MultiFactorResolver+Combine.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/MultiFactorResolver+Combine.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCombineSwift/Sources/Auth/OAuthProvider+Combine.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/OAuthProvider+Combine.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/OAuthProvider+Combine.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/OAuthProvider+Combine.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCombineSwift/Sources/Auth/PhoneAuthProvider+Combine.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/PhoneAuthProvider+Combine.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/PhoneAuthProvider+Combine.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/PhoneAuthProvider+Combine.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCombineSwift/Sources/Auth/User+Combine.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/User+Combine.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/User+Combine.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAuthCombineSwift.build/Objects-normal/arm64/User+Combine.o"
+  }
+}

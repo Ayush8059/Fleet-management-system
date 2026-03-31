@@ -1,0 +1,4 @@
+module grpcWrapper {
+umbrella "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/grpc-binary/grpc-Wrapper/include"
+export *
+}

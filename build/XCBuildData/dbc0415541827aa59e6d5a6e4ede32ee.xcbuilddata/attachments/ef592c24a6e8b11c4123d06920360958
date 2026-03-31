@@ -1,0 +1,4 @@
+module FirebaseCrashlytics {
+umbrella header "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FirebaseCrashlytics.h"
+export *
+}

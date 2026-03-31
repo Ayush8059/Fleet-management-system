@@ -1,0 +1,76 @@
+{
+  "" : {
+    "const-values" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SwiftSMTP-primary.swiftconstvalues",
+    "dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SwiftSMTP-primary.d",
+    "diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SwiftSMTP-primary.dia",
+    "emit-module-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SwiftSMTP-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SwiftSMTP-primary-emit-module.dia",
+    "pch" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SwiftSMTP-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SwiftSMTP-primary.swiftdeps"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/Attachment.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Attachment.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Attachment.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Attachment.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/AuthEncoder.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/AuthEncoder.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/AuthEncoder.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/AuthEncoder.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/AuthMethod.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/AuthMethod.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/AuthMethod.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/AuthMethod.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/Command.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Command.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Command.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Command.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/Common.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Common.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Common.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Common.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/DataSender.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/DataSender.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/DataSender.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/DataSender.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/Mail.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Mail.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Mail.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Mail.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/MailSender.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/MailSender.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/MailSender.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/MailSender.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/Response.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Response.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Response.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/Response.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/SMTP.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SMTP.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SMTP.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SMTP.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/SMTPError.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SMTPError.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SMTPError.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SMTPError.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/SMTPSocket.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SMTPSocket.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SMTPSocket.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/SMTPSocket.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/Sources/SwiftSMTP/TLSConfiguration.swift" : {
+    "index-unit-output-path" : "/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/TLSConfiguration.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/TLSConfiguration.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/Swift-SMTP/build/SwiftSMTP.build/Release-iphoneos/SwiftSMTP.build/Objects-normal/arm64/TLSConfiguration.o"
+  }
+}

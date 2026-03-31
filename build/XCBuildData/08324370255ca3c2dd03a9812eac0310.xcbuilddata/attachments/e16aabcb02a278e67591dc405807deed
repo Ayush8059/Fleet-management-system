@@ -1,0 +1,4 @@
+module FirebaseAnalyticsCoreWrapper {
+umbrella "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAnalyticsCoreWrapper/include"
+export *
+}

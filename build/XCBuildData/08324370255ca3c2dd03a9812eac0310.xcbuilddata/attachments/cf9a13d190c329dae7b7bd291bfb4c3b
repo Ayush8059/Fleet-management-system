@@ -1,0 +1,16 @@
+{
+  "" : {
+    "const-values" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAI.build/Objects-normal/arm64/FirebaseAI-primary.swiftconstvalues",
+    "dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAI.build/Objects-normal/arm64/FirebaseAI-primary.d",
+    "diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAI.build/Objects-normal/arm64/FirebaseAI-primary.dia",
+    "emit-module-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAI.build/Objects-normal/arm64/FirebaseAI-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAI.build/Objects-normal/arm64/FirebaseAI-primary-emit-module.dia",
+    "pch" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAI.build/Objects-normal/arm64/FirebaseAI-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAI.build/Objects-normal/arm64/FirebaseAI-primary.swiftdeps"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAI/Wrapper/Sources/FirebaseAIWrapper.swift" : {
+    "index-unit-output-path" : "/Firebase.build/Release-iphoneos/FirebaseAI.build/Objects-normal/arm64/FirebaseAIWrapper.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAI.build/Objects-normal/arm64/FirebaseAIWrapper.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/build/Firebase.build/Release-iphoneos/FirebaseAI.build/Objects-normal/arm64/FirebaseAIWrapper.o"
+  }
+}

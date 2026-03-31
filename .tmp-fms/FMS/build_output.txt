@@ -1,0 +1,8 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild build -project FMS.xcodeproj -scheme FMS -sdk iphonesimulator -destination "generic/platform=iOS Simulator"
+
+Build settings from command line:
+    SDKROOT = iphonesimulator26.2
+
+2026-03-20 11:58:43.826 xcodebuild[8199:42136745] Writing error result bundle to /var/folders/gw/qyq_c_zs0075nd8vqdnzrsf00000gn/T/ResultBundle_2026-20-03_11-58-0043.xcresult
+xcodebuild: error: 'FMS.xcodeproj' does not exist.

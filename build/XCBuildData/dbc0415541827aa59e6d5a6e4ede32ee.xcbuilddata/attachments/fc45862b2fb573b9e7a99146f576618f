@@ -1,0 +1,4 @@
+module FirebaseAnalyticsCoreTarget {
+umbrella "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/SwiftPM-PlatformExclude/FirebaseAnalyticsCoreWrap/include"
+export *
+}

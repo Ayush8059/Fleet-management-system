@@ -1,0 +1,4 @@
+module AppAuthCore {
+umbrella "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/AppAuth-iOS/Sources/AppAuthCore"
+export *
+}

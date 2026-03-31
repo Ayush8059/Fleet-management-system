@@ -1,0 +1,4 @@
+module leveldb {
+umbrella "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/leveldb/include"
+export *
+}

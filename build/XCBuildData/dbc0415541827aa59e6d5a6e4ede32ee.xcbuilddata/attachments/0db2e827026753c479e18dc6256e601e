@@ -1,0 +1,4 @@
+module opensslWrapper {
+umbrella "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/grpc-binary/openssl-grpc-Wrapper/include"
+export *
+}

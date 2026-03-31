@@ -1,0 +1,13 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project FMS.xcodeproj -scheme FMS -configuration Debug -sdk iphonesimulator build
+
+Build settings from command line:
+    SDKROOT = iphonesimulator26.2
+
+Resolve Package Graph
+file not found at path: /Users/admin15/Library/Developer/Xcode/DerivedData/FMS-foiuykyvwztmxtbepjtfafykdcgo/SourcePackages/artifacts/grpc-binary/grpc/grpc.zipfatalError
+2026-03-24 12:51:10.628 xcodebuild[17256:44549725] Writing error result bundle to /var/folders/gw/qyq_c_zs0075nd8vqdnzrsf00000gn/T/ResultBundle_2026-24-03_12-51-0010.xcresult
+xcodebuild: error: Could not resolve package dependencies:
+  file not found at path: /Users/admin15/Library/Developer/Xcode/DerivedData/FMS-foiuykyvwztmxtbepjtfafykdcgo/SourcePackages/artifacts/grpc-binary/grpc/grpc.zip
+  fatalError
+

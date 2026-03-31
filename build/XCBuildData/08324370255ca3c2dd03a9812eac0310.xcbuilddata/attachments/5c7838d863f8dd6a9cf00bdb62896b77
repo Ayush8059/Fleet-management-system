@@ -1,0 +1,16 @@
+{
+  "" : {
+    "const-values" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/LoggerAPI/build/LoggerAPI.build/Release-iphoneos/LoggerAPI.build/Objects-normal/arm64/LoggerAPI-primary.swiftconstvalues",
+    "dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/LoggerAPI/build/LoggerAPI.build/Release-iphoneos/LoggerAPI.build/Objects-normal/arm64/LoggerAPI-primary.d",
+    "diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/LoggerAPI/build/LoggerAPI.build/Release-iphoneos/LoggerAPI.build/Objects-normal/arm64/LoggerAPI-primary.dia",
+    "emit-module-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/LoggerAPI/build/LoggerAPI.build/Release-iphoneos/LoggerAPI.build/Objects-normal/arm64/LoggerAPI-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/LoggerAPI/build/LoggerAPI.build/Release-iphoneos/LoggerAPI.build/Objects-normal/arm64/LoggerAPI-primary-emit-module.dia",
+    "pch" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/LoggerAPI/build/LoggerAPI.build/Release-iphoneos/LoggerAPI.build/Objects-normal/arm64/LoggerAPI-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/LoggerAPI/build/LoggerAPI.build/Release-iphoneos/LoggerAPI.build/Objects-normal/arm64/LoggerAPI-primary.swiftdeps"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/LoggerAPI/Sources/LoggerAPI/Logger.swift" : {
+    "index-unit-output-path" : "/LoggerAPI.build/Release-iphoneos/LoggerAPI.build/Objects-normal/arm64/Logger.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/LoggerAPI/build/LoggerAPI.build/Release-iphoneos/LoggerAPI.build/Objects-normal/arm64/Logger.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/LoggerAPI/build/LoggerAPI.build/Release-iphoneos/LoggerAPI.build/Objects-normal/arm64/Logger.o"
+  }
+}

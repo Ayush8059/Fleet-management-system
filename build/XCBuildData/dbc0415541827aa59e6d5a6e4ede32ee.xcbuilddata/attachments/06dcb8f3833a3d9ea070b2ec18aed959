@@ -1,0 +1,21 @@
+{
+  "" : {
+    "const-values" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLService-primary.swiftconstvalues",
+    "dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLService-primary.d",
+    "diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLService-primary.dia",
+    "emit-module-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLService-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLService-primary-emit-module.dia",
+    "pch" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLService-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLService-primary.swiftdeps"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/Sources/SSLService/SSLPointerTricks.swift" : {
+    "index-unit-output-path" : "/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLPointerTricks.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLPointerTricks.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLPointerTricks.o"
+  },
+  "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/Sources/SSLService/SSLService.swift" : {
+    "index-unit-output-path" : "/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLService.o",
+    "llvm-bc" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLService.bc",
+    "object" : "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/BlueSSLService/build/SSLService.build/Release-iphoneos/SSLService.build/Objects-normal/arm64/SSLService.o"
+  }
+}

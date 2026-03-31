@@ -1,0 +1,391 @@
+{
+  "" : {
+    "const-values" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FMS-primary.swiftconstvalues",
+    "dependencies" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FMS-primary.d",
+    "diagnostics" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FMS-primary.dia",
+    "emit-module-dependencies" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FMS-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FMS-primary-emit-module.dia",
+    "pch" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FMS-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FMS-primary.swiftdeps"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Backend/AuthViewModel.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AuthViewModel.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AuthViewModel.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AuthViewModel.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Backend/FirestoreService.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FirestoreService.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FirestoreService.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FirestoreService.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Backend/LocationManager.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LocationManager.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LocationManager.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LocationManager.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Components/AppColors.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AppColors.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AppColors.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AppColors.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Components/DriverCardInfoView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverCardInfoView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverCardInfoView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverCardInfoView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Components/InfoCardView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InfoCardView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InfoCardView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InfoCardView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Components/ScreenHeaderView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ScreenHeaderView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ScreenHeaderView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ScreenHeaderView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Components/SearchBar.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/SearchBar.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/SearchBar.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/SearchBar.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Components/StatsCard.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/StatsCard.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/StatsCard.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/StatsCard.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Components/StatusBadgeView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/StatusBadgeView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/StatusBadgeView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/StatusBadgeView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Components/TripCardView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripCardView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripCardView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripCardView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Components/TripDetailCard.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripDetailCard.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripDetailCard.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripDetailCard.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/FMSApp.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FMSApp.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FMSApp.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FMSApp.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/ModelView/DriverViewModel.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverViewModel.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverViewModel.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverViewModel.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/ModelView/MaintenanceViewModel.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceViewModel.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceViewModel.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceViewModel.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/ModelView/NotificationViewModel.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/NotificationViewModel.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/NotificationViewModel.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/NotificationViewModel.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/ModelView/TripViewModel.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripViewModel.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripViewModel.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripViewModel.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/ModelView/VehicleViewModel.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/VehicleViewModel.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/VehicleViewModel.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/VehicleViewModel.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Models/Driver.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/Driver.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/Driver.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/Driver.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Models/FleetManager.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetManager.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetManager.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetManager.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Models/NotificationItem.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/NotificationItem.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/NotificationItem.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/NotificationItem.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/RootView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/RootView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/RootView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/RootView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Auth/AuthView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AuthView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AuthView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AuthView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Auth/LoginView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LoginView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LoginView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LoginView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Auth/OTPVerificationView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/OTPVerificationView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/OTPVerificationView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/OTPVerificationView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Auth/SignUpView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/SignUpView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/SignUpView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/SignUpView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Driver/DriverDashBoardView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverDashBoardView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverDashBoardView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverDashBoardView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Driver/DriverFuelLogView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverFuelLogView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverFuelLogView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverFuelLogView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Driver/DriverMaintenanceView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverMaintenanceView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverMaintenanceView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverMaintenanceView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Driver/DriverNavigationView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverNavigationView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverNavigationView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverNavigationView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Driver/DriverProfileView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverProfileView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverProfileView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverProfileView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Driver/DriverSettingView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverSettingView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverSettingView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverSettingView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Driver/DriverTabView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverTabView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverTabView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverTabView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Driver/DriverTripsView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverTripsView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverTripsView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverTripsView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/DashBoard/CreateWorkOrderScreen.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/CreateWorkOrderScreen.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/CreateWorkOrderScreen.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/CreateWorkOrderScreen.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/DashBoard/InspectionScreen.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InspectionScreen.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InspectionScreen.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InspectionScreen.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/DashBoard/MaintenanceApprovalView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceApprovalView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceApprovalView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceApprovalView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/DashBoard/MaintenanceDashBoardView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceDashBoardView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceDashBoardView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceDashBoardView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/DashBoard/MaintenanceTheme.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceTheme.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceTheme.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceTheme.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/DashBoard/MyWorkOrdersView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MyWorkOrdersView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MyWorkOrdersView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MyWorkOrdersView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/DashBoard/RequestQueueView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/RequestQueueView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/RequestQueueView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/RequestQueueView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/DashBoard/ScheduledMaintenanceDetail.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ScheduledMaintenanceDetail.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ScheduledMaintenanceDetail.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ScheduledMaintenanceDetail.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/DashBoard/ScheduledMaintenanceView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ScheduledMaintenanceView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ScheduledMaintenanceView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ScheduledMaintenanceView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/Inventory/InventoryView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InventoryView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InventoryView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InventoryView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/Logs/LogDetailsView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LogDetailsView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LogDetailsView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LogDetailsView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/Logs/LogsView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LogsView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LogsView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LogsView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Maintenance/MaintenanceTabBar.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceTabBar.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceTabBar.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceTabBar.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Driver/AddEditDriverView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AddEditDriverView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AddEditDriverView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AddEditDriverView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Driver/DriverCardView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverCardView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverCardView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverCardView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Driver/DriverDetailView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverDetailView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverDetailView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverDetailView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Driver/DriverInfoCardView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverInfoCardView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverInfoCardView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverInfoCardView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Driver/DriverListView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverListView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverListView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverListView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Driver/DriverStatusView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverStatusView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverStatusView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/DriverStatusView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/FleetFuelAnalyticsView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetFuelAnalyticsView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetFuelAnalyticsView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetFuelAnalyticsView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/FleetManagerDashboard.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetManagerDashboard.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetManagerDashboard.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetManagerDashboard.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/MainTabView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MainTabView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MainTabView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MainTabView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Maintenance/FleetCreateWorkOrderView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetCreateWorkOrderView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetCreateWorkOrderView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetCreateWorkOrderView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Maintenance/FleetMaintenanceView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetMaintenanceView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetMaintenanceView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/FleetMaintenanceView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Maintenance/PendingMaintenanceView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/PendingMaintenanceView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/PendingMaintenanceView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/PendingMaintenanceView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/MaintenanceRequest.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceRequest.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceRequest.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/MaintenanceRequest.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Profile/ChangePasswordView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ChangePasswordView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ChangePasswordView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/ChangePasswordView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Profile/EditProfileView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/EditProfileView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/EditProfileView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/EditProfileView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Trip/AddEditTripView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AddEditTripView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AddEditTripView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AddEditTripView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Trip/CurveView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/CurveView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/CurveView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/CurveView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Trip/LineView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LineView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LineView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LineView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Trip/LiveTripsView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LiveTripsView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LiveTripsView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LiveTripsView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Trip/LocationSearchService.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LocationSearchService.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LocationSearchService.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/LocationSearchService.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Trip/RouteMapView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/RouteMapView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/RouteMapView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/RouteMapView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Trip/TripDetailsView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripDetailsView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripDetailsView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripDetailsView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Trip/TripViewList.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripViewList.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripViewList.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/TripViewList.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Vehicle/AddEditVehicleView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AddEditVehicleView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AddEditVehicleView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/AddEditVehicleView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Vehicle/InfoRow.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InfoRow.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InfoRow.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/InfoRow.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Vehicle/Vehicle Details.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/Vehicle Details.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/Vehicle Details.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/Vehicle Details.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Role-Fleet_Manager/Vehicle/VehicleListView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/VehicleListView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/VehicleListView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/VehicleListView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/FMS/Views/Shared/NotificationsView.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/NotificationsView.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/NotificationsView.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/NotificationsView.o"
+  },
+  "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/garvitpareek/Downloads/FMS/build/FMS.build/Release-iphoneos/FMS.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}

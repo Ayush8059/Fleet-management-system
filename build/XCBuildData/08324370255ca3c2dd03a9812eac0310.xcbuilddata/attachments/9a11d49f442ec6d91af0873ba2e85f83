@@ -1,0 +1,4 @@
+module FirebaseCoreExtension {
+umbrella "/Users/garvitpareek/Library/Developer/Xcode/DerivedData/FMS-cdamodpvtyqdwyhbwvqhjodhourb/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCore/Extension"
+export *
+}

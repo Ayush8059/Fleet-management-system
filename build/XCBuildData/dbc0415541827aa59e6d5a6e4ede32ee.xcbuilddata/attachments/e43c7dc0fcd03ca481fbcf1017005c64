@@ -1,0 +1,4 @@
+module SwiftSMTP {
+header "SwiftSMTP-Swift.h"
+export *
+}
